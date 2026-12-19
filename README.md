@@ -2,7 +2,7 @@
 
 # Half-Life WON Mod Archive
 
-Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and unmodified official Valve HLDS dedicated server installers. Contains 125 files across 5 GitHub releases, with 124 files mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive) (`ag-6.3.4-win.zip` is hosted on GitHub Releases only). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
+Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and unmodified official Valve HLDS dedicated server installers. Contains 127 files across 5 GitHub releases, with 126 files mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive) (`ag-6.3.4-win.zip` is hosted on GitHub Releases only). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 
@@ -18,6 +18,8 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 | --- | --- | --- | --- | --- | --- |
 | Windows | HLDS 4.1.1.1 | HL 1.1.1.0 | [hlserver4111.exe](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlserver4111.exe) | 119.0 MB | `823ee09df9a8ef310a8303420e033334608bb2f72d213ab89bb534b9d78fb669` |
 | Linux | HLDS 3.1.1.1 | HL 1.1.1.0 | [hlds_l_3111_full.bin](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds_l_3111_full.bin) | 116.3 MB | `d852368e606736033be85992459e343e994775ab36463aced44b04a7672484ea` |
+| Windows | HLDS 4.1.0.8 | HL 1.1.0.8 | [hlserver4108.exe](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlserver4108.exe) | 111.4 MB | `26ea99d6f4a13fe22f11b8c600ea58207aca97da44234477b0ee90e83ef11438` |
+| Linux | HLDS 3.1.0.8 | HL 1.1.0.8 | [hlds_l_3108_full.tar.gz](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds_l_3108_full.tar.gz) | 111.1 MB | `206f9d6052dda67adb5a3503627ff5264d5fd36ee1c3afe0a5d150689a3c65f2` |
 | Windows | HLDS 4.0.1.6 | HL 1.0.1.6 | [hlserver4016.exe](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlserver4016.exe) | 87.7 MB | `152654df69b75a1f92b83056fa65e1683457b6526c8febb82cc0795616090951` |
 | Linux | HLDS 3.0.1.6 | HL 1.0.1.6 | [hlds_l3016.tar.gz](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds_l3016.tar.gz) | 87.7 MB | `d17a6d7d049add297dbae9ce7ad404bc14262f444f4e34d646a60743b3b80030` |
 
@@ -118,7 +120,7 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 This is a non-commercial community preservation archive with no affiliation with Valve Corporation or any original mod team.
 
 - All mod archives require a legally owned copy of Half-Life with its `valve/` base installation. No Half-Life client files are distributed here.
-- The Valve dedicated server packages (`hlserver4111.exe`, `hlds_l_3111_full.bin`, `hlserver4016.exe`, `hlds_l3016.tar.gz`) are exact, unmodified Valve releases distributed under the included Valve Primary Server EULA.
+- The Valve dedicated server packages (`hlserver4111.exe`, `hlds_l_3111_full.bin`, `hlserver4108.exe`, `hlds_l_3108_full.tar.gz`, `hlserver4016.exe`, `hlds_l3016.tar.gz`) are exact, unmodified Valve releases distributed under the included Valve Primary Server EULA.
 - Rights holders or mod authors who want any file removed can open a [GitHub issue](https://github.com/triple030/goldsrc-won-archive/issues) or contact the repository maintainer (`triple030`) for immediate removal.
 
 ## Related Projects
