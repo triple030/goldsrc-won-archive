@@ -2,7 +2,7 @@
 
 # Half-Life WON Mod Archive
 
-Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and unmodified official Valve HLDS dedicated server installers. Contains 127 files across 5 GitHub releases, with 126 files mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive) (`ag-6.3.4-win.zip` is hosted on GitHub Releases only). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
+Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and official Valve HLDS dedicated server installers, also mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 
@@ -120,7 +120,7 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 This is a non-commercial community preservation archive with no affiliation with Valve Corporation or any original mod team.
 
 - All mod archives require a legally owned copy of Half-Life with its `valve/` base installation. No Half-Life client files are distributed here.
-- The Valve dedicated server packages (`hlserver4111.exe`, `hlds_l_3111_full.bin`, `hlserver4108.exe`, `hlds_l_3108_full.tar.gz`, `hlserver4016.exe`, `hlds_l3016.tar.gz`) are exact, unmodified Valve releases distributed under the included Valve Primary Server EULA.
+- The Valve dedicated server packages are unmodified original Valve releases with their included documentation and license files preserved intact.
 - Rights holders or mod authors who want any file removed can open a [GitHub issue](https://github.com/triple030/goldsrc-won-archive/issues) or contact the repository maintainer (`triple030`) for immediate removal.
 
 ## Related Projects
