@@ -2,7 +2,7 @@
 
 # Half-Life WON Mod Archive
 
-Half-Life WON multiplayer mods for Windows (zip) and Linux servers (tar.gz), just the plain mod folders with no installers. Mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive).
+Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and unmodified official Valve HLDS dedicated server installers. Contains 125 files across 5 GitHub releases, with 124 files mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive) (`ag-6.3.4-win.zip` is hosted on GitHub Releases only). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 
@@ -10,16 +10,16 @@ Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 - ✓* works with minor issues
 - x incompatible
 
-## Half-Life and Valve
+## Half-Life Dedicated Server (Valve)
 
-| Mod | Version | Build | Root | WON | Steam | Xash3D | Windows | Linux |
-| --- | --- | --- | --- | :---: | :---: | :---: | --- | --- |
-| Half-Life | 1.1.1.0 / HLDS 3.1.1.1 | 2002-06-06 | `valve/` | ✓ | x | ✓ | [zip (193.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hl-1.1.1.0-win.zip) | [tar.gz (57.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds-3.1.1.1-linux.tar.gz) |
-| Half-Life | 1.1.0.8 | 2001-09-14 | `valve/` | ✓ | x | ✓ | [zip (192.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hl-1.1.0.8-win.zip) | - |
-| Half-Life | 1.0.1.6 / HLDS 3.0.1.6 | 2000-02-09 | `valve/` | ✓ | x | x | [zip (188.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hl-1.0.1.6-win.zip) | [tar.gz (68.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds-3.0.1.6-linux.tar.gz) |
-| Deathmatch Classic | 1.0 | 2002-06-08 | `dmc/` | ✓ | ✓ | ✓ | [zip (14.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/dmc-1.0-win.zip) | [tar.gz (10.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/dmc-1.0-linux.tar.gz) |
-| Ricochet | 1.0 | 2002-06-11 | `ricochet/` | ✓ | ✓ | ✓ | [zip (4.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/ricochet-1.0-win.zip) | [tar.gz (3.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/ricochet-1.0-linux.tar.gz) |
-| Team Fortress Classic | 1.5 | 2002-06-08 | `tfc/` | ✓ | ✓ | ✓ | [zip (56.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/tfc-1.5-win.zip) | [tar.gz (41.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/tfc-1.5-linux.tar.gz) |
+Unmodified official Valve dedicated server installers. No Half-Life client files are hosted here.
+
+| Platform | Version | Target | File | Size | SHA256 |
+| --- | --- | --- | --- | --- | --- |
+| Windows | HLDS 4.1.1.1 | HL 1.1.1.0 | [hlserver4111.exe](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlserver4111.exe) | 119.0 MB | `823ee09df9a8ef310a8303420e033334608bb2f72d213ab89bb534b9d78fb669` |
+| Linux | HLDS 3.1.1.1 | HL 1.1.1.0 | [hlds_l_3111_full.bin](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds_l_3111_full.bin) | 116.3 MB | `d852368e606736033be85992459e343e994775ab36463aced44b04a7672484ea` |
+| Windows | HLDS 4.0.1.6 | HL 1.0.1.6 | [hlserver4016.exe](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlserver4016.exe) | 87.7 MB | `152654df69b75a1f92b83056fa65e1683457b6526c8febb82cc0795616090951` |
+| Linux | HLDS 3.0.1.6 | HL 1.0.1.6 | [hlds_l3016.tar.gz](https://github.com/triple030/goldsrc-won-archive/releases/download/valve/hlds_l3016.tar.gz) | 87.7 MB | `d17a6d7d049add297dbae9ce7ad404bc14262f444f4e34d646a60743b3b80030` |
 
 ## Counter-Strike
 
@@ -80,9 +80,6 @@ Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 | Desert Crisis | 1.5c | 2003-06-05 | `dcrisis/` | ✓ | ✓ | ✓ | [zip (129.3 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/dc-1.5c-win.zip) | [tar.gz (129.1 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/dc-1.5c-linux.tar.gz) |
 | Digital Paintball | Gold | 2006-10-15 | `dpb/` | ✓ | ✓ | ✓ | [zip (79.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/dpb-gold-win.zip) | - |
 | DMC ThreeWave CTF | 1.0 | 2002-01-30 | `3wave/` | ✓ | ✓ | ✓ | [zip (21.1 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/dmc-3wave-win.zip) | - |
-| Earth's Special Forces | Beta 1.3 Open Beta | 2008-08-28 | `esf_openbeta/` | x | ✓ | ✓ | [zip (315.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.3-openbeta-win.zip) | [tar.gz (311.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.3-openbeta-linux.tar.gz) |
-| Earth's Special Forces | Beta 1.2.3 | 2004-11-15 | `esf/` | ✓ | ✓ | ✓ | [zip (208.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.2.3-win.zip) | [tar.gz (207.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.2.3-linux.tar.gz) |
-| Earth's Special Forces | Beta 1.2 | 2004-05-06 | `esf/` | ✓ | ✓ | ✓ | [zip (184.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.2-win.zip) | [tar.gz (82.3 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/esf-beta1.2-linux.tar.gz) |
 | Firearms | 3.0 | 2005-04-11 | `firearms/` | ✓ | ✓ | ✓ | [zip (180.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-3.0-win.zip) | [tar.gz (180.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-3.0-linux.tar.gz) |
 | Firearms | 2.9 | 2004-05-05 | `firearms/` | ✓ | ✓ | ✓ | [zip (171.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-2.9-win.zip) | [tar.gz (172.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-2.9-linux.tar.gz) |
 | Firearms | 2.5 | 2001-03-23 | `firearms/` | ✓ | ✓ | ✓ | [zip (63.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-2.5-win.zip) | [tar.gz (64.3 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/fa-2.5-linux.tar.gz) |
@@ -94,7 +91,6 @@ Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 | Master Sword | 1.4 | 2005-02-12 | `msdev/` | ✓ | ✓ | ✓ | [zip (136.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ms-1.4-win.zip) | - |
 | Natural Selection | 3.3b9 | 2024-05-11 | `ns/` | x | ✓ | ✓ | [zip (199.3 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ns-3.3b9-win.zip) | [tar.gz (197.3 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ns-3.3b9-linux.tar.gz) |
 | Natural Selection | 2.0 | 2003-07-30 | `ns/` | ✓ | ✓ | ✓ | [zip (86.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ns-2.0-win.zip) | [tar.gz (85.8 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ns-2.0-linux.tar.gz) |
-| Rival Species | 1.224 | 2005-12-22 | `rspecies/` | ✓ | ✓ | ✓ | [zip (79.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/rs-1.224-win.zip) | [tar.gz (79.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/rs-1.224-linux.tar.gz) |
 | Science & Industry | 1.4b14 | 2019-01-21 | `si/` | ✓ | ✓ | ✓ | [zip (202.8 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.4b14-win.zip) | [tar.gz (201.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.4b14-linux.tar.gz) |
 | Science & Industry | 1.1 | 2006-12-03 | `si/` | ✓ | ✓ | ✓ | [zip (79.1 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.1-win.zip) | [tar.gz (69.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.1-linux.tar.gz) |
 | Science & Industry | 1.0 | 2004-07-19 | `si/` | ✓ | ✓ | ✓ | [zip (73.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.0-win.zip) | [tar.gz (72.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/si-1.0-linux.tar.gz) |
@@ -110,13 +106,20 @@ Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
 | The Specialists | 2.1 | 2004-04-15 | `ts/` | ✓ | ✓ | ✓ | [zip (143.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ts-2.1-win.zip) | - |
 | The Specialists | 2.0.1 / 2.0 | 2003-08-01 | `ts/` | ✓ | ✓ | ✓ | [zip (122.1 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ts-2.0.1-win.zip) | [tar.gz (105.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ts-2.0-linux.tar.gz) |
 | They Hunger | 3 MP | 2001-03-26 | `hunger/` | ✓ | ✓ | ✓ | [zip (66.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/theyhunger-3mp-win.zip) | - |
-| Underworld: Bloodline | 2.0 | 2003-09-15 | `underworld/` | ✓ | ✓ | ✓ | [zip (33.8 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/underworld-2.0-win.zip) | [tar.gz (33.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/underworld-2.0-linux.tar.gz) |
 | Vampire Slayer | Chapter VI 6.0 | 2004-08-30 | `VS/` | ✓ | ✓ | ✓ | [zip (134.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-6.0-win.zip) | [tar.gz (135.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-6.0-linux.tar.gz) |
 | Vampire Slayer | Chapter V 5.0b | 2003-04-24 | `VS/` | ✓ | ✓ | ✓ | [zip (71.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-5.0b-win.zip) | [tar.gz (84.1 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-5.0b-linux.tar.gz) |
 | Vampire Slayer | Chapter IV 4.1b | 2002-07-05 | `VS/` | ✓ | ✓ | ✓ | [zip (55.4 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-4.1b-win.zip) | [tar.gz (56.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/vs-4.1b-linux.tar.gz) |
 | Wanted! | 1.6 | 2001-07-30 | `wantedhl/` | ✓ | ✓ | ✓ | [zip (105.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/wanted-1.6-win.zip) | - |
 | Wizard Wars | 1.3.0 Public Beta | 2008-08-28 | `wizardwars_beta/` | ✓ | ✓ | ✓ | [zip (83.2 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ww-1.3.0-win.zip) | [tar.gz (82.0 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ww-1.3.0-linux.tar.gz) |
 | Wizard Wars | 1.05 | 2001-07-07 | `wizwars/` | ✓ | ✓ | ✓ | [zip (56.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/third-party-mods/ww-1.05-win.zip) | - |
+
+## Archive Notice and Takedown
+
+This is a non-commercial community preservation archive with no affiliation with Valve Corporation or any original mod team.
+
+- All mod archives require a legally owned copy of Half-Life with its `valve/` base installation. No Half-Life client files are distributed here.
+- The Valve dedicated server packages (`hlserver4111.exe`, `hlds_l_3111_full.bin`, `hlserver4016.exe`, `hlds_l3016.tar.gz`) are exact, unmodified Valve releases distributed under the included Valve Primary Server EULA.
+- Rights holders or mod authors who want any file removed can open a [GitHub issue](https://github.com/triple030/goldsrc-won-archive/issues) or contact the repository maintainer (`triple030`) for immediate removal.
 
 ## Related Projects
 
