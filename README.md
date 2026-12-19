@@ -25,6 +25,8 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 
 ## Counter-Strike
 
+Mod files only (`cstrike/` folder), not the full game. Requires your own Half-Life installation.
+
 | Version | Build | Root | WON | Steam | Xash3D | Windows | Linux |
 | --- | --- | --- | :---: | :---: | :---: | --- | --- |
 | 1.5 | 2002-06-10 | `cstrike/` | ✓ | x | x | [zip (120.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/counter-strike/cs-1.5-win.zip) | [tar.gz (106.9 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/counter-strike/cs-1.5-linux.tar.gz) |
@@ -48,6 +50,8 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 
 ## Day of Defeat
 
+Mod files only (`dod/` folder), not the full game. Requires your own Half-Life installation.
+
 | Version | Build | Root | WON | Steam | Xash3D | Windows | Linux |
 | --- | --- | --- | :---: | :---: | :---: | --- | --- |
 | 1.0 | 2003-04-08 | `dod/` | ✓ | x | x | [zip (176.8 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/day-of-defeat/dod-1.0-win.zip) | [tar.gz (168.6 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/day-of-defeat/dod-1.0-linux.tar.gz) |
@@ -57,6 +61,8 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 | Beta 1.1 | 2001-02-08 | `dod/` | ✓ | ✓ | ✓ | [zip (70.7 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/day-of-defeat/dod-beta1.1-win.zip) | [tar.gz (71.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/day-of-defeat/dod-beta1.1-linux.tar.gz) |
 
 ## Sven Co-op
+
+Mod files only (`svencoop/` folder), not the full game. Requires your own Half-Life installation.
 
 | Version | Build | Root | WON | Steam | Xash3D | Windows | Linux |
 | --- | --- | --- | :---: | :---: | :---: | --- | --- |
@@ -68,6 +74,8 @@ Unmodified official Valve dedicated server installers. No Half-Life client files
 | 1.3 | 1999-12-11 | `svencoop/` | ✓ | x | x | [zip (7.5 MB)](https://github.com/triple030/goldsrc-won-archive/releases/download/sven-coop/svencoop-1.3-win.zip) | - |
 
 ## Third-Party Mods
+
+Mod folders only, not the full game. Requires your own Half-Life installation.
 
 | Mod | Version | Build | Root | WON | Steam | Xash3D | Windows | Linux |
 | --- | --- | --- | --- | :---: | :---: | :---: | --- | --- |
