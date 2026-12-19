@@ -4,7 +4,7 @@
 
 Community archive of Half-Life WON multiplayer mods (plain mod folders for Windows as zip and Linux servers as tar.gz) and official Valve HLDS dedicated server installers, also mirrored on [Archive.org](https://archive.org/details/hl1-won-mods-archive). Checksums for all files are listed in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-Tested on WON HL, Steam HL (25th Anniversary), and Xash3D-FWGS (32-bit).
+Tested on WON, Steam, and Xash3D.
 
 - ✓ works
 - ✓* works with minor issues
